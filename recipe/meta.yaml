@@ -1,5 +1,5 @@
 {% set name = "paramax" %}
-{% set version = "0.0.3" %}
+{% set version = "0.0.4" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/paramax-{{ version }}.tar.gz
-  sha256: f99992188d83a69e7a99623efdd4986b1d2dc60ac9af3933f60444ca3daef8ee
+  sha256: 9c11c452270b8279b1a0117461c9c641106c7120117c1830bd5c951ba9325719
 
 build:
   noarch: python
